@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mini Royale</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="wrap">
+    <header><div class="brand">MINI <b>ROYALE</b></div><div class="hint">WASD pohyb · myš míření · kliknutí střelba · E sebrat vybavení</div></header>
+    <section id="gameBox">
+      <canvas id="game" width="1000" height="650"></canvas>
+      <div id="overlay">
+        <div class="panel">
+          <h1 id="headline">MINI ROYALE</h1>
+          <p id="description">Přežij, sbírej vybavení a zůstaň v bezpečné zóně.</p>
+          <button id="start">HRÁT</button>
+        </div>
+      </div>
+      <div id="hud">
+        <div class="stat"><span>ŽIVOTY</span><strong id="hp">100</strong></div>
+        <div class="stat"><span>VYBAVENÍ</span><strong id="ammo">∞</strong></div>
+        <div class="stat"><span>HRÁČI</span><strong id="alive">13</strong></div>
+        <div class="stat"><span>ZÓNA</span><strong id="zone">100%</strong></div>
+      </div>
+      <div id="toast"></div>
+    </section>
+    <footer>Mini Royale je fanouškovská arkádová ukázka, ne kopie původní hry. Hraješ proti počítačovým protivníkům.</footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
